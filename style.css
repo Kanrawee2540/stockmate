@@ -1,0 +1,99 @@
+:root {
+    --primary: #7c3aed;
+    --danger: #d93025;
+    --bg: #f4f7fb;
+    --text: #1f2937;
+    --border: #dbe3ee;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: "Sarabun", "Segoe UI", Tahoma, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+.container { max-width: 900px; margin: 30px auto; padding: 0 16px; }
+
+.card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+.topbar h1 { margin: 0; color: var(--primary); }
+
+/* ปุ่มและลิงก์ปุ่ม */
+button, .btn {
+    display: inline-block;
+    padding: 9px 18px;
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+button:hover, .btn:hover { opacity: 0.88; }
+.btn-danger { background: var(--danger); }
+.btn-light { background: #e5eaf2; color: var(--text); }
+.btn-sm { padding: 5px 12px; font-size: 14px; }
+form.inline { display: inline; }
+
+/* ตาราง */
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { padding: 12px; text-align: left; border-bottom: 1px solid var(--border); }
+th { background: var(--primary); color: #fff; }
+tr:hover td { background: #f0f6ff; }
+tr.low td { background: #ffd6d6; color: #b00000; }
+
+/* ฟอร์ม */
+label { display: block; margin-top: 14px; font-weight: 600; }
+input, select, textarea {
+    width: 100%;
+    padding: 9px;
+    margin-top: 6px;
+    border: 1px solid #aab4c3;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+}
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid var(--primary);
+    border-color: var(--primary);
+}
+input[type=number] { max-width: 160px; }
+.actions { margin-top: 20px; display: flex; gap: 10px; align-items: center; }
+
+/* ซ่อนลูกศรขึ้นลงของช่องตัวเลข */
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+input[type=number] { -moz-appearance: textfield; appearance: textfield; }
+
+/* ข้อความ error */
+.error {
+    background: #ffe5e5;
+    color: #b00000;
+    padding: 10px 14px;
+    border-radius: 6px;
+}
+
+/* หน้าล็อกอิน */
+.login-box { max-width: 380px; margin: 80px auto; }
+.login-box h2 { text-align: center; color: var(--primary); margin-top: 0; }
+.login-box button { width: 100%; margin-top: 20px; }
